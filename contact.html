@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUMA — Контакты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.svg" alt="PUMA"></a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О бренде</a></li>
+                    <li><a href="products.html">Продукты</a></li>
+                    <li><a href="contact.html" class="active">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Баннер -->
+    <section class="banner">
+        <img src="images/contact-banner.svg" alt="Свяжитесь с PUMA">
+    </section>
+
+    <!-- Контакты и форма -->
+    <section class="section">
+        <div class="container">
+            <h1 class="section-title">Свяжитесь с <span>нами</span></h1>
+
+            <div class="contact-wrap">
+                <div class="contact-form">
+                    <h3>Напишите нам</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" placeholder="Иван Иванов" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="ivan@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" placeholder="Напишите ваш вопрос или предложение..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-red">Отправить</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Наши контакты</h3>
+                    <p><strong>Адрес:</strong> 91074 Herzogenaurach, Германия<br>PUMA SE, PUMA Way 1</p>
+                    <p><strong>Телефон:</strong> +49 (9132) 81-0</p>
+                    <p><strong>Email:</strong> info@puma.com</p>
+
+                    <h3 style="margin-top: 30px;">Мы в соцсетях</h3>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">YouTube</a>
+                    </div>
+
+                    <p style="margin-top: 30px; font-size: 14px; color: #999;">
+                        * Это учебный проект. Информация может не соответствовать действительности.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 PUMA. Учебный проект. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
